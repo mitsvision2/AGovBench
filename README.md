@@ -94,7 +94,7 @@ NeurIPS 2026 · SocialAgent Workshop
 If you find AGovBench useful in your research, please cite the relevant workshop publication.
 
 <a name="socialagent-bibtex"></a>
-<details>
+<details open>
 <summary>SocialAgent · BibTeX</summary>
 
 ```bibtex
@@ -107,7 +107,7 @@ If you find AGovBench useful in your research, please cite the relevant workshop
 }
 ```
 
-</details>
+</details open>
 
 <a name="ai4good-bibtex"></a>
 <details>
