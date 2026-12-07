@@ -30,7 +30,7 @@ AGovBench is a framework for evaluating agentic governance, connecting how agent
   <img src="assets/record.svg" alt="Conceptual episode record linking public messages and optional provider-exposed reasoning outputs to proposals, executed edits, resulting states, and evaluator observations.">
 </picture>
 
-The workshop study measures participation, proposals, persistence, and outcomes. Linked records also let researchers compare what agents anticipated with what followed.
+By linking deliberation, available reasoning outputs, actions, intervention states, and measured consequences, AGovBench supports the study of both governance processes and their outcomes.
 
 ## First evaluated domain · Hiring
 
@@ -50,16 +50,19 @@ Five stakeholders negotiate the strengths of existing relationships. Each execut
 In this Claude Sonnet 4.6 episode, all five agents backed the same state. Similar candidates received more consistent predictions, while the group disparity widened. Agents saw masked labels and stakeholder scores. Fairness and predictive-performance metrics were withheld from their prompts. The figure restores the edge name and shows the evaluator’s measurements. *SocialAgent paper, Appendix G.1.*
 
 
-## A glimpse into agentic governance
+
+## Exploring agentic governance dynamics
 
 How do different models navigate collective decisions, and what consequences emerge from their agreement?
-
-![Agreement and measured consequences across 235 governance episodes.](assets/consensus.svg)
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/landscape-mobile.svg">
   <img src="assets/landscape.svg" alt="Governance landscape showing edge coverage and state persistence across 46 experimental configurations and a descriptive human reference.">
 </picture>
+
+The governance landscape maps structural exploration (edge coverage) against state persistence, highlighting distinct patterns of collective governance across models and experimental conditions.
+
+Across 235 governance episodes, 93.6% reached consensus. Among the 220 consensus episodes, 34 improved both demographic parity and individual fairness, while balanced accuracy declined in 87.3% and at least one stakeholder score declined in 77.7%. Agreement alone does not establish desirable governance outcomes.
 
 For detailed findings, experimental comparisons, and analysis, see our [SocialAgent workshop paper](https://openreview.net/pdf?id=WCfueU8Hiq).
 
