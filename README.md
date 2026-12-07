@@ -107,10 +107,10 @@ If you find AGovBench useful in your research, please cite the relevant workshop
 }
 ```
 
-</details open>
+</details>
 
 <a name="ai4good-bibtex"></a>
-<details>
+<details open>
 <summary>AI4GOOD · BibTeX</summary>
 
 ```bibtex
